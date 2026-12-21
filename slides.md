@@ -24,11 +24,14 @@ drawings: { enabled: false }
 
 # Alquilar en Madre de Dios es adivinar
 
-<div class="grid2">
+<div class="grid2" style="align-items:stretch;margin-top:8px">
+<div style="display:flex;flex-direction:column;justify-content:space-between">
 <div>
 <div class="big">31.6 %</div>
-<div class="mut" style="font-size:19px;margin:6px 0 22px">de las viviendas de Madre de Dios son alquiladas: la proporción más alta del país (Lima 22.9 %, Perú 16.3 %).</div>
+<div class="mut" style="font-size:20px;margin:6px 0 10px">de las viviendas de Madre de Dios son alquiladas: la proporción más alta del país (Lima 22.9 %, Perú 16.3 %).</div>
 <div class="small">Fuente: INEI, Censos Nacionales 2017.</div>
+</div>
+<div style="background:#e6f2ec;border-radius:16px;padding:22px 26px;font-size:22px;line-height:1.45;color:#1c2b25"><b style="color:#0b6e4f">El cliente que paga es el arrendador:</b> propietarios y administradores sin un canal profesional para publicar, destacar y verificar sus anuncios.</div>
 </div>
 <div>
 <div class="card" style="margin-bottom:12px"><div class="small">Grupo de Facebook</div>“Alquilo cuarto cerca a la UNAMAD, interesados al inbox”</div>
@@ -37,7 +40,6 @@ drawings: { enabled: false }
 <div style="margin-top:14px"><span class="chip">Sin precio</span><span class="chip">Sin fotos</span><span class="chip">Sin disponibilidad</span><span class="chip red">Estafas con adelantos</span></div>
 </div>
 </div>
-<div class="mut" style="margin-top:30px;font-size:23px"><b style="color:var(--ink)">El cliente que paga es el arrendador</b>: propietarios y administradores sin un canal profesional para publicar, destacar y verificar sus anuncios.</div>
 
 <!--
 [0:15–1:10] El mercado existe: Madre de Dios tiene la mayor proporción de viviendas alquiladas del Perú. Pero se alquila por Facebook, WhatsApp y carteles: sin precio, sin fotos, sin saber si sigue disponible, y con estafas de adelanto. Nuestro cliente, el que paga, es el arrendador: no tiene un canal profesional.
@@ -211,16 +213,15 @@ drawings: { enabled: false }
 
 # Buscamos S/ 37,786 de capital para lanzar
 
-<div style="display:flex;height:64px;border-radius:14px;overflow:hidden;font-weight:700;color:#fff;font-size:17px">
-<div style="width:76.5%;background:#0b6e4f;padding:20px">Desarrollo S/ 45,600</div><div style="width:5%;background:#3f9b7b"></div><div style="width:18.5%;background:#ff6b4a;padding:20px">Equipos S/ 11,050</div>
+<div style="display:flex;height:84px;border-radius:14px;overflow:hidden;font-weight:700;color:#fff;font-size:17px">
+<div style="width:76.5%;background:#0b6e4f;padding:0 24px;line-height:84px;font-size:22px">Desarrollo S/ 45,600</div><div style="width:5%;background:#3f9b7b"></div><div style="width:18.5%;background:#ff6b4a;padding:0 14px;line-height:84px;font-size:18px;white-space:nowrap">Equipos S/ 11,050</div>
 </div>
-<div class="grid2" style="margin-top:16px;font-size:16px">
-<div class="mut">Desarrollo: MVP web, app offline-first, AWS, UX y seguridad. Cumplimiento (S/ 2,954): Ley 29733, marca INDECOPI, empresa. Equipos: laptops (S/ 7,800 en especie), smartphones y UPS.</div>
-<div><div class="stat"><span>Inversión total (CAPEX + capital de trabajo)</span><b>S/ 62,977</b></div>
-<div class="stat"><span>Capital propio / inversionista ángel (60 %)</span><b class="g">S/ 37,786</b></div>
-<div class="stat"><span>Préstamo bancario al 11 % (40 %)</span><b>S/ 25,191</b></div></div>
+<div style="display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:20px;margin-top:30px">
+<div class="card" style="padding:26px 28px"><div class="mut" style="font-size:19px">Inversión total<br>(CAPEX + capital de trabajo)</div><div class="num" style="font-size:60px;margin-top:14px;color:#1c2b25">S/ 62,977</div></div>
+<div class="card hl" style="padding:26px 28px"><div class="mut" style="font-size:19px">Capital propio / ángel<br>(60 %)</div><div class="num" style="font-size:60px;margin-top:14px">S/ 37,786</div></div>
+<div class="card" style="padding:26px 28px"><div class="mut" style="font-size:19px">Préstamo bancario al 11 %<br>(40 %)</div><div class="num" style="font-size:60px;margin-top:14px;color:#1c2b25">S/ 25,191</div></div>
 </div>
-<div style="margin-top:20px;font-size:30px;font-weight:800">ubikha · decidir dónde vivir, <span style="color:#0b6e4f">sin adivinar.</span> Gracias.</div>
+<div style="margin-top:46px;font-size:38px;font-weight:800">ubikha · decidir dónde vivir, <span style="color:#0b6e4f">sin adivinar.</span> Gracias.</div>
 
 <!--
 [9:15–10:00] Pedimos 37,786 soles de capital: el 76% va al desarrollo y el resto a cumplimiento legal y equipos. Con eso, el proyecto devuelve un VAN de 52 mil soles y una TIR de 28.6%, y la simulación dice que crea valor en 84% de los escenarios. UBIKHA: decidir dónde vivir, sin adivinar. Gracias; estamos atentos a sus preguntas.
