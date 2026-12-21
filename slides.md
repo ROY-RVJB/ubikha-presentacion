@@ -124,28 +124,6 @@ drawings: { enabled: false }
 
 ---
 
-# Crece con aliados, no con más gente
-
-<div style="display:flex;justify-content:space-between;text-align:center;margin-top:10px">
-<div><div class="num">57</div><div class="mut">Año 1<br>Puerto Maldonado</div></div>
-<div><div class="num">97</div><div class="mut">Año 2<br>+ Pucallpa y Tarapoto</div></div>
-<div><div class="num">146</div><div class="mut">Año 3</div></div>
-<div><div class="num">198</div><div class="mut">Año 4</div></div>
-<div><div class="num" style="color:#ff6b4a;font-size:60px">247</div><div class="mut">Año 5<br>arrendadores pagando</div></div>
-</div>
-<div class="grid2" style="margin-top:34px">
-<div><b style="font-size:19px">Alianzas</b><div style="margin-top:8px"><span class="chip">UNAMAD y universidades</span><span class="chip">Embajadores universitarios</span><span class="chip">ProInnóvate: a postular cuando abra su convocatoria regional</span></div>
-<div class="small" style="margin-top:10px">Abrir una ciudad = activar su catálogo + un practicante de moderación (S/ 600 al mes desde el año 2).</div></div>
-<div><b style="font-size:19px">Impacto regional</b><div style="margin-top:8px"><span class="chip">Menos recorridos: la búsqueda empieza en el celular</span><span class="chip">Menos estafas</span><span class="chip">Mejor uso de viviendas existentes</span></div></div>
-</div>
-
-<!--
-[4:35–5:20] Este negocio crece con aliados, no con más gente. Primero, la UNAMAD y otras universidades: de ahí salen los embajadores que captan arrendadores, y eso ya está dentro de los 200 soles de captación. Segundo, fondos públicos de innovación como ProInnóvate: una vía a la que postularemos cuando abra su convocatoria para nuestra región, para cofinanciar el lanzamiento; no la damos por asumida en las cifras. Con esa base abrimos Pucallpa y Tarapoto en el año dos: de 57 a 97 arrendadores, y a 247 en el año cinco. Abrir una ciudad cuesta un practicante de soporte, no un equipo nuevo. Ahora Cristian les muestra si la cuenta cierra.
--->
-
-
----
-
 # Viable a 5 años: VAN S/ 51,954 y TIR 28.6 %
 
 <div class="grid2">
@@ -166,7 +144,7 @@ drawings: { enabled: false }
 </div>
 
 <!--
-[5:20–6:45] La inversión inicial es de 62,977 soles, financiada 60% con capital propio y 40% con un préstamo al 11%. A 5 años, el VAN económico es de 52 mil soles al WACC de 12.7%, con TIR de 28.6% y beneficio-costo de 1.82. El payback es de 3.6 años. Año 1 es pérdida, EBITDA positivo desde el año 2, y el VAN sigue siendo positivo incluso descontando al 22%.
+[4:35–6:00] La inversión inicial es de 62,977 soles, financiada 60% con capital propio y 40% con un préstamo al 11%. A 5 años, el VAN económico es de 52 mil soles al WACC de 12.7%, con TIR de 28.6% y beneficio-costo de 1.82. El payback es de 3.6 años. Año 1 es pérdida, EBITDA positivo desde el año 2, y el VAN sigue siendo positivo incluso descontando al 22%.
 -->
 
 ---
@@ -186,7 +164,7 @@ drawings: { enabled: false }
 <div class="small" style="margin-top:6px">Distribuciones triangulares: clientes y crecimiento ±40 %, churn 1–4 %, CAC S/ 150–300, precio ±10 %, destacados 5–11, CAPEX −10 %/+30 %. Código y 10,000 corridas entregados.</div>
 
 <!--
-[6:45–7:50] Simulamos 10 mil escenarios variando clientes, crecimiento, churn, CAC, precio, destacados y CAPEX. En 84% de los casos el VAN es positivo; el VAN medio es 44 mil soles. El peor 5% pierde más de 22 mil, y el VaR al 95% es 66 mil respecto a la media. La lectura: el riesgo está en conseguir clientes, no en la tecnología ni en la nube. Por eso el plan arranca con embajadores universitarios en una sola ciudad.
+[6:00–7:05] Simulamos 10 mil escenarios variando clientes, crecimiento, churn, CAC, precio, destacados y CAPEX. En 84% de los casos el VAN es positivo; el VAN medio es 44 mil soles. El peor 5% pierde más de 22 mil, y el VaR al 95% es 66 mil respecto a la media. La lectura: el riesgo está en conseguir clientes, no en la tecnología ni en la nube. Por eso el plan arranca con embajadores universitarios en una sola ciudad.
 -->
 
 ---
@@ -196,9 +174,31 @@ drawings: { enabled: false }
 <Dashboard />
 
 <!--
-[7:50–9:15] Este es el tablero conectado al modelo: cambien un supuesto y se recalculan VAN, TIR, payback y LTV sobre CAC en vivo. Si el crecimiento baja o el churn sube, vemos al instante dónde el proyecto deja de crear valor. [En vivo: botón Pesimista, luego Optimista, luego mover crecimiento y churn.]
+[7:05–8:30] Este es el tablero conectado al modelo: cambien un supuesto y se recalculan VAN, TIR, payback y LTV sobre CAC en vivo. Si el crecimiento baja o el churn sube, vemos al instante dónde el proyecto deja de crear valor. [En vivo: botón Pesimista, luego Optimista, luego mover crecimiento y churn.]
 -->
 
+---
+
+# Escalar ciudades, no el equipo
+
+<div style="display:flex;justify-content:space-between;text-align:center;margin-top:10px">
+<div><div class="num">57</div><div class="mut">Año 1<br>Puerto Maldonado</div></div>
+<div><div class="num">97</div><div class="mut">Año 2<br>+ Pucallpa y Tarapoto</div></div>
+<div><div class="num">146</div><div class="mut">Año 3</div></div>
+<div><div class="num">198</div><div class="mut">Año 4</div></div>
+<div><div class="num" style="color:#ff6b4a;font-size:60px">247</div><div class="mut">Año 5<br>arrendadores pagando</div></div>
+</div>
+<div class="grid2" style="margin-top:34px">
+<div><b style="font-size:19px">Alianzas</b><div style="margin-top:8px"><span class="chip">UNAMAD y universidades</span><span class="chip">Embajadores universitarios</span><span class="chip">ProInnóvate: a postular cuando abra su convocatoria regional</span></div>
+<div class="small" style="margin-top:10px">Abrir una ciudad = activar su catálogo + un practicante de moderación (S/ 600 al mes desde el año 2).</div></div>
+<div><b style="font-size:19px">Impacto regional</b><div style="margin-top:8px"><span class="chip">Menos recorridos: la búsqueda empieza en el celular</span><span class="chip">Menos estafas</span><span class="chip">Mejor uso de viviendas existentes</span></div></div>
+</div>
+
+<!--
+[8:30–9:15] Este negocio crece con aliados, no con más gente. Primero, la UNAMAD y otras universidades: de ahí salen los embajadores que captan arrendadores, y eso ya está dentro de los 200 soles de captación. Segundo, fondos públicos de innovación como ProInnóvate: una vía a la que postularemos cuando abra su convocatoria para nuestra región, para cofinanciar el lanzamiento; no la damos por asumida en las cifras. Con esa base abrimos Pucallpa y Tarapoto en el año dos: de 57 a 97 arrendadores, y a 247 en el año cinco. Abrir una ciudad cuesta un practicante de soporte, no un equipo nuevo. Y con eso le paso la palabra a Alexander.
+-->
+
+---
 
 # Buscamos S/ 37,786 de capital para lanzar
 

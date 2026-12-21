@@ -21,21 +21,21 @@ Cada diapositiva tiene su guion en un comentario `<!-- ... -->` al final, con lo
 
 Las diapositivas se separan con `---`. Líneas aproximadas:
 
-| # | Tema | Quién | Tiempo |
-|---|---|---|---|
-| Portada | Portada | Alexander | 0:00 |
-| 1 | Alquilar en Madre de Dios es adivinar (Gancho) | Alexander | 0:00–1:10 |
-| 2 | Fichas claras y verificadas (Solución) | Alexander | 1:10–1:55 |
-| 3 | La app real, funcionando hoy (video de 43 s) | Roy | 1:55–3:05 |
-| 4 | Validamos barato hoy; luego AWS (Arquitectura) | Roy | 3:05–3:45 |
-| 5 | Cobramos al arrendador (Monetización) | Roy | 3:45–4:35 |
-| 6 | Crece con aliados, no con más gente (Alianzas y escala) | Roy | 4:35–5:20 |
-| 7 | Viabilidad a 5 años | Cristian | 5:20–6:45 |
-| 8 | Montecarlo, 10,000 escenarios | Cristian | 6:45–7:50 |
-| 9 | Dashboard | Cristian | 7:50–9:15 |
-| 10 | Buscamos S/ 37,786 (Uso de fondos y cierre) | Alexander | 9:15–10:00 |
+| # | Tema | Línea |
+|---|---|---|
+| Portada | Portada | 11 |
+| 1 | Alquilar en Madre de Dios es adivinar (Gancho) | 25 |
+| 2 | Fichas claras y verificadas (Solución) | 48 |
+| 3 | Demo en vivo | 70 |
+| 4 | Serverless en AWS (Arquitectura) | 87 |
+| 5 | Cobramos al arrendador (Monetización) | 109 |
+| 6 | Viabilidad a 5 años | 131 |
+| 7 | Montecarlo, 10,000 escenarios | 156 |
+| 8 | Dashboard | 176 |
+| 9 | Escalar ciudades (incluye Alianzas e Impacto) | 186 |
+| 10 | Buscamos S/ 37,786 (Uso de fondos y cierre) | 207 |
 
-> Los cuatro bloques de Roy van seguidos (diapositivas 3 a 6).
+> **Ojo:** el orden actual del archivo no coincide del todo con el reparto. Las **Alianzas** están dentro de la diapositiva 9 «Escalar ciudades», que va después del Dashboard, y «Viabilidad» es la 6 en el archivo. Hay que acordar el orden final y reordenar `slides.md` en consecuencia.
 
 ## Cómo empezar
 
