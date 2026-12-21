@@ -117,9 +117,10 @@ drawings: { enabled: false }
 <div><div class="num" style="color:#ff6b4a">16×</div><div class="mut">LTV / CAC</div></div>
 </div>
 <div class="small" style="margin-top:22px">Ingresos: S/ 42,156 con 57 arrendadores (año 1) y S/ 208,799 con 247 (año 5). LTV = ingreso anual por cliente × 95.5 % ÷ churn anual: cálculo propio, meta defendible ≥ 3×. El cobro dentro de la app es el siguiente paso.</div>
+<div style="margin-top:14px"><b style="font-size:19px">Aliados</b> <span class="chip">UNAMAD y universidades: embajadores (ya dentro del CAC)</span><span class="chip">ProInnóvate: a postular, no incluido en las cifras</span></div>
 
 <!--
-[3:45–4:35] ¿Y cómo gana dinero UBIKHA? El inquilino busca gratis; quien paga es el arrendador, por suscripción. Plan Pro: 39 soles al mes, hasta tres anuncios. Plan Gestión: 99 soles, hasta diez. Y el anuncio destacado: 15 soles por una semana arriba del catálogo. Con 57 arrendadores en el año uno ingresamos unos 42 mil soles; con 247 en el año cinco, casi 209 mil. Captar a cada arrendador cuesta 200 soles; asumimos 2 % de bajas al mes y 4.5 % de comisión de cobro. Cada cliente deja unos 740 soles al año y, según nuestro propio cálculo, vale unas dieciséis veces lo que cuesta captarlo. El cobro dentro de la app es el siguiente paso.
+[3:45–4:45] ¿Y cómo gana dinero UBIKHA? El inquilino busca gratis; quien paga es el arrendador, por suscripción. Plan Pro: 39 soles al mes, hasta tres anuncios. Plan Gestión: 99 soles, hasta diez. Y el anuncio destacado: 15 soles por una semana arriba del catálogo. Con 57 arrendadores en el año uno ingresamos unos 42 mil soles; con 247 en el año cinco, casi 209 mil. Captar a cada arrendador cuesta 200 soles, y ahí entran nuestros aliados: la UNAMAD y otras universidades aportan los embajadores que los captan. Además postularemos a ProInnóvate cuando abra su convocatoria para nuestra región; no lo damos por asumido en las cifras. Asumimos 2 % de bajas al mes y 4.5 % de comisión de cobro. Cada cliente deja unos 740 soles al año y, según nuestro propio cálculo, vale unas dieciséis veces lo que cuesta captarlo. El cobro dentro de la app es el siguiente paso.
 -->
 
 ---
@@ -144,7 +145,7 @@ drawings: { enabled: false }
 </div>
 
 <!--
-[4:35–6:00] La inversión inicial es de 62,977 soles, financiada 60% con capital propio y 40% con un préstamo al 11%. A 5 años, el VAN económico es de 52 mil soles al WACC de 12.7%, con TIR de 28.6% y beneficio-costo de 1.82. El payback es de 3.6 años. Año 1 es pérdida, EBITDA positivo desde el año 2, y el VAN sigue siendo positivo incluso descontando al 22%.
+[4:45–6:10] La inversión inicial es de 62,977 soles, financiada 60% con capital propio y 40% con un préstamo al 11%. A 5 años, el VAN económico es de 52 mil soles al WACC de 12.7%, con TIR de 28.6% y beneficio-costo de 1.82. El payback es de 3.6 años. Año 1 es pérdida, EBITDA positivo desde el año 2, y el VAN sigue siendo positivo incluso descontando al 22%.
 -->
 
 ---
@@ -164,7 +165,7 @@ drawings: { enabled: false }
 <div class="small" style="margin-top:6px">Distribuciones triangulares: clientes y crecimiento ±40 %, churn 1–4 %, CAC S/ 150–300, precio ±10 %, destacados 5–11, CAPEX −10 %/+30 %. Código y 10,000 corridas entregados.</div>
 
 <!--
-[6:00–7:05] Simulamos 10 mil escenarios variando clientes, crecimiento, churn, CAC, precio, destacados y CAPEX. En 84% de los casos el VAN es positivo; el VAN medio es 44 mil soles. El peor 5% pierde más de 22 mil, y el VaR al 95% es 66 mil respecto a la media. La lectura: el riesgo está en conseguir clientes, no en la tecnología ni en la nube. Por eso el plan arranca con embajadores universitarios en una sola ciudad.
+[6:10–7:15] Simulamos 10 mil escenarios variando clientes, crecimiento, churn, CAC, precio, destacados y CAPEX. En 84% de los casos el VAN es positivo; el VAN medio es 44 mil soles. El peor 5% pierde más de 22 mil, y el VaR al 95% es 66 mil respecto a la media. La lectura: el riesgo está en conseguir clientes, no en la tecnología ni en la nube. Por eso el plan arranca con embajadores universitarios en una sola ciudad.
 -->
 
 ---
@@ -174,7 +175,7 @@ drawings: { enabled: false }
 <Dashboard />
 
 <!--
-[7:05–8:30] Este es el tablero conectado al modelo: cambien un supuesto y se recalculan VAN, TIR, payback y LTV sobre CAC en vivo. Si el crecimiento baja o el churn sube, vemos al instante dónde el proyecto deja de crear valor. [En vivo: botón Pesimista, luego Optimista, luego mover crecimiento y churn.]
+[7:15–8:40] Este es el tablero conectado al modelo: cambien un supuesto y se recalculan VAN, TIR, payback y LTV sobre CAC en vivo. Si el crecimiento baja o el churn sube, vemos al instante dónde el proyecto deja de crear valor. [En vivo: botón Pesimista, luego Optimista, luego mover crecimiento y churn.]
 -->
 
 ---
@@ -188,14 +189,12 @@ drawings: { enabled: false }
 <div><div class="num">198</div><div class="mut">Año 4</div></div>
 <div><div class="num" style="color:#ff6b4a;font-size:60px">247</div><div class="mut">Año 5<br>arrendadores pagando</div></div>
 </div>
-<div class="grid2" style="margin-top:34px">
-<div><b style="font-size:19px">Alianzas</b><div style="margin-top:8px"><span class="chip">UNAMAD y universidades</span><span class="chip">Embajadores universitarios</span><span class="chip">ProInnóvate: a postular cuando abra su convocatoria regional</span></div>
-<div class="small" style="margin-top:10px">Abrir una ciudad = activar su catálogo + un practicante de moderación (S/ 600 al mes desde el año 2).</div></div>
-<div><b style="font-size:19px">Impacto regional</b><div style="margin-top:8px"><span class="chip">Menos recorridos: la búsqueda empieza en el celular</span><span class="chip">Menos estafas</span><span class="chip">Mejor uso de viviendas existentes</span></div></div>
-</div>
+<div style="margin-top:34px">
+<div><b style="font-size:19px">Impacto regional</b><div style="margin-top:8px"><span class="chip">Menos recorridos: la búsqueda empieza en el celular</span><span class="chip">Menos estafas</span><span class="chip">Mejor uso de viviendas existentes</span></div>
+<div class="small" style="margin-top:14px">Abrir una ciudad = activar su catálogo + un practicante de moderación (S/ 600 al mes desde el año 2).</div></div></div>
 
 <!--
-[8:30–9:15] Este negocio crece con aliados, no con más gente. Primero, la UNAMAD y otras universidades: de ahí salen los embajadores que captan arrendadores, y eso ya está dentro de los 200 soles de captación. Segundo, fondos públicos de innovación como ProInnóvate: una vía a la que postularemos cuando abra su convocatoria para nuestra región, para cofinanciar el lanzamiento; no la damos por asumida en las cifras. Con esa base abrimos Pucallpa y Tarapoto en el año dos: de 57 a 97 arrendadores, y a 247 en el año cinco. Abrir una ciudad cuesta un practicante de soporte, no un equipo nuevo. Y con eso le paso la palabra a Alexander.
+[8:40–9:15] Sin crecer el equipo, pasamos de 57 arrendadores en el año 1 a 247 en el año 5, abriendo Pucallpa y Tarapoto en el año 2. Abrir una ciudad cuesta un practicante, no un equipo nuevo. El impacto: menos recorridos en mototaxi, menos estafas y mejor uso de las viviendas que ya existen.
 -->
 
 ---
