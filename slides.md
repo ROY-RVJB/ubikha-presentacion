@@ -67,19 +67,21 @@ drawings: { enabled: false }
 
 ---
 
-# Demo en vivo: del catálogo a la publicación
+# Demo en vivo: la app funcionando
 
-<div style="display:grid;grid-template-columns:7fr 4fr;gap:34px;align-items:center">
-<video id="demo" src="/demo.webm" muted playsinline preload="auto" onclick="this.paused?this.play():this.pause()" style="width:100%"></video>
-<div style="font-size:20px;line-height:1.55">
-<b style="color:#0b6e4f">Inquilino</b><br>① Explora el catálogo con fotos y precios<br>② Revisa la ficha: comodidades y reseñas<br>③ Guarda favoritos y reserva<br><br>
-<b style="color:#0b6e4f">Arrendador</b><br>① Panel: anuncios activos y en revisión<br>② Publica guiado: tipo, ubicación, capacidad y comodidades<br>③ Cada anuncio se revisa antes de ser visible
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:6px">
+<div style="background:#fff;border:1px solid #d7e4dd;border-radius:14px;padding:22px 26px;font-size:21px;line-height:1.6">
+<b style="color:#0b6e4f;font-size:24px">Inquilino · busca gratis</b><br>① Catálogo con mapa y fotos<br>② Filtra por zona, tipo y precio<br>③ Ficha con comodidades<br>④ Contacta al arrendador por WhatsApp
+</div>
+<div style="background:#fff;border:1px solid #d7e4dd;border-radius:14px;padding:22px 26px;font-size:21px;line-height:1.6">
+<b style="color:#0b6e4f;font-size:24px">Arrendador · quien paga</b><br>① Panel con sus anuncios<br>② Publica un inmueble paso a paso<br>③ Cada anuncio se revisa antes de ser visible
 </div>
 </div>
-<div class="small" style="margin-top:10px">MVP web real (React 19 + TypeScript). Datos de ejemplo de Puerto Maldonado.</div>
+<div style="margin-top:26px;font-size:22px;color:#0b6e4f;font-weight:700;text-align:center">▶ Cambiar a la aplicación (otra ventana)</div>
+<div class="small" style="margin-top:14px">MVP web real: Next.js · NestJS · Supabase (PostgreSQL). Datos de prueba de Puerto Maldonado.</div>
 
 <!--
-[1:55–3:05] Esta es la aplicación funcionando. El inquilino explora el catálogo, abre la ficha con fotos, comodidades y reseñas, guarda favoritos y reserva. Ahora el arrendador: ve su panel con anuncios activos y en revisión, y publica uno nuevo guiado paso a paso —tipo de propiedad, ubicación, capacidad y comodidades—; cada anuncio pasa por revisión antes de ser visible. Los filtros por zona y precio son el siguiente paso del roadmap.
+[1:55–3:05] Ahora la aplicación funcionando, en vivo. Como inquilino busco gratis: catálogo con mapa y fotos, filtro por zona, tipo y precio, ficha con comodidades y contacto directo al arrendador por WhatsApp. Como arrendador, que es quien paga, veo mis anuncios y publico uno nuevo paso a paso; cada anuncio se revisa antes de ser visible. [Alt+Tab a la app; si falla, seguir con el relato y volver a las diapositivas.]
 -->
 
 ---

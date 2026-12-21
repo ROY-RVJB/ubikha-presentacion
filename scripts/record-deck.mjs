@@ -2,7 +2,7 @@ import { chromium } from 'playwright'
 import fs from 'node:fs'
 // Duración por diapositiva (s) — suma 600 s = 10:00 exactos
 const FROM = +(process.env.FROM || 1) // diapositiva inicial (para regrabar solo una cola)
-const DUR = [15, 55, 45, 70, 40, 50, 85, 65, 85, 45, 45].slice(FROM - 1)
+const DUR = [15, 55, 45, 70, 40, 50, 85, 65, 85, 45, 45].slice(FROM - 1, +(process.env.TO || 11))
 const OUT = 'shots/deck-video'; fs.rmSync(OUT, { recursive: true, force: true })
 const b = await chromium.launch()
 const c = await b.newContext({ viewport: { width: 1280, height: 720 }, recordVideo: { dir: OUT, size: { width: 1280, height: 720 } } })
@@ -35,11 +35,12 @@ const runBoard = async (b0) => {
   }
 let start = 0; const starts = DUR.map((d, i) => (start += i ? DUR[i - 1] : 0))
 log('slide ' + FROM)
+if (FROM === 4) await pg.evaluate(() => { const v = document.getElementById('demo'); v && (v.currentTime = 0, v.play()) })
 if (FROM === 9) { const i = 0; /* acciones del tablero al inicio */ await runBoard(0) }
 for (let i = 1; i < DUR.length; i++) {
   await at(starts[i]); await pg.evaluate(() => { document.activeElement && document.activeElement.blur() }); await pg.keyboard.press('ArrowRight'); log('slide ' + (FROM + i)); await pg.waitForTimeout(600)
-  if (FROM + i === 4) await pg.evaluate(() => { const v = document.getElementById('demo'); v.currentTime = 0; return v.play() })
+  if (FROM + i === 4) await pg.evaluate(() => { const v = document.getElementById('demo'); v && (v.currentTime = 0, v.play()) })
   if (FROM + i === 9) await runBoard(starts[i])
 }
 await at(DUR.reduce((a, b) => a + b, 0)); log('fin')
-const v = pg.video(); await c.close(); const p = await v.path(); fs.copyFileSync(p, process.env.FROM ? 'shots/deck-tail.webm' : 'shots/deck-raw.webm'); fs.writeFileSync(process.env.FROM ? 'shots/deck-tail-offset.txt' : 'shots/deck-offset.txt', String(offset)); await b.close(); console.log('offset', offset)
+const v = pg.video(); await c.close(); const p = await v.path(); fs.copyFileSync(p, process.env.TAG ? `shots/deck-${process.env.TAG}.webm` : process.env.FROM ? 'shots/deck-tail.webm' : 'shots/deck-raw.webm'); fs.writeFileSync(process.env.TAG ? `shots/deck-${process.env.TAG}-offset.txt` : process.env.FROM ? 'shots/deck-tail-offset.txt' : 'shots/deck-offset.txt', String(offset)); await b.close(); console.log('offset', offset)
