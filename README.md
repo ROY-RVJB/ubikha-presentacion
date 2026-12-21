@@ -21,21 +21,21 @@ Cada diapositiva tiene su guion en un comentario `<!-- ... -->` al final, con lo
 
 Las diapositivas se separan con `---`. Líneas aproximadas:
 
-| # | Tema | Línea |
-|---|---|---|
-| Portada | Portada | 11 |
-| 1 | Alquilar en Madre de Dios es adivinar (Gancho) | 25 |
-| 2 | Fichas claras y verificadas (Solución) | 48 |
-| 3 | Demo en vivo | 70 |
-| 4 | Serverless en AWS (Arquitectura) | 87 |
-| 5 | Cobramos al arrendador (Monetización) | 109 |
-| 6 | Viabilidad a 5 años | 131 |
-| 7 | Montecarlo, 10,000 escenarios | 156 |
-| 8 | Dashboard | 176 |
-| 9 | Escalar ciudades (incluye Alianzas e Impacto) | 186 |
-| 10 | Buscamos S/ 37,786 (Uso de fondos y cierre) | 207 |
+| # | Tema | Quién | Tiempo |
+|---|---|---|---|
+| Portada | Portada | Alexander | 0:00 |
+| 1 | Alquilar en Madre de Dios es adivinar (Gancho) | Alexander | 0:15–1:10 |
+| 2 | Fichas claras y verificadas (Solución) | Alexander | 1:10–1:55 |
+| 3 | La app real, funcionando hoy (video de 43 s) | Roy | 1:55–3:05 |
+| 4 | Validamos barato hoy; luego AWS (Arquitectura) | Roy | 3:05–3:45 |
+| 5 | Cobramos al arrendador (Monetización y alianzas) | Roy | 3:45–4:45 |
+| 6 | Viabilidad a 5 años | Cristian | 4:45–6:10 |
+| 7 | Montecarlo, 10,000 escenarios | Cristian | 6:10–7:15 |
+| 8 | Dashboard | Cristian | 7:15–8:40 |
+| 9 | Escalar ciudades (crecimiento e impacto) | Alexander | 8:40–9:15 |
+| 10 | Buscamos S/ 37,786 (Inversión y cierre) | Alexander | 9:15–10:00 |
 
-> **Ojo:** el orden actual del archivo no coincide del todo con el reparto. Las **Alianzas** están dentro de la diapositiva 9 «Escalar ciudades», que va después del Dashboard, y «Viabilidad» es la 6 en el archivo. Hay que acordar el orden final y reordenar `slides.md` en consecuencia.
+Los bloques de cada persona van seguidos y el total suma 10:00. Las notas del orador de cada diapositiva llevan su marca de tiempo.
 
 ## Cómo empezar
 
@@ -81,7 +81,6 @@ Reglas para no pisarnos:
 | `style.css` | Estilos globales |
 | `components/` | Componentes Vue: `Dashboard.vue`, `Charts.vue`, `model.js` (modelo financiero) |
 | `public/` | Archivos estáticos: `demo.webm`, `data.json` |
-| `scripts/` | Utilidades para grabar capturas y video (no son parte del deck) |
 
 ## Despliegue
 
