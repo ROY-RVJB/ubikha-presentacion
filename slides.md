@@ -1,0 +1,222 @@
+---
+theme: default
+title: UBIKHA — Pitch
+canvasWidth: 1280
+aspectRatio: 16/9
+transition: none
+colorSchema: light
+fonts: { sans: Manrope }
+drawings: { enabled: false }
+---
+
+<div class="cover" style="position:absolute;inset:0;padding:70px 90px;display:flex;flex-direction:column;justify-content:center">
+<h1>ubikha</h1>
+<div class="tag">Decidir dónde vivir en Puerto Maldonado, sin adivinar.</div>
+<div style="margin-top:70px;font-size:20px;color:#d8efe5;line-height:1.7">Cristian Achiri Copacondori · Roy Ccorimanya Apaza · Ronald Alexander Suni Ayma<br>Formulación y Evaluación de Proyectos de Información · Ingeniería de Sistemas e Informática · UNAMAD</div>
+<div style="position:absolute;bottom:50px;font-size:18px;color:#bfe3d3">Alquiler residencial por meses · Madre de Dios → Pucallpa y Tarapoto</div>
+</div>
+
+<!--
+[0:00–0:15] Buenas. Somos el equipo UBIKHA, de Ingeniería de Sistemas de la UNAMAD. En 10 minutos les mostramos un negocio de software, un MVP funcionando y por qué la cuenta cierra.
+-->
+
+---
+
+# Alquilar en Madre de Dios es adivinar
+
+<div class="grid2">
+<div>
+<div class="big">31.6 %</div>
+<div class="mut" style="font-size:19px;margin:6px 0 22px">de las viviendas de Madre de Dios son alquiladas: la proporción más alta del país (Lima 22.9 %, Perú 16.3 %).</div>
+<div class="small">Fuente: INEI, Censos Nacionales 2017.</div>
+</div>
+<div>
+<div class="card" style="margin-bottom:12px"><div class="small">Grupo de Facebook</div>“Alquilo cuarto cerca a la UNAMAD, interesados al inbox”</div>
+<div class="card" style="margin-bottom:12px"><div class="small">WhatsApp</div>“¿Precio? ¿Sigue disponible? ¿Tiene fotos?”</div>
+<div class="card" style="border-color:#ff6b4a"><div class="small">Cartel en la calle</div>“Se alquila · Adelanto de dos meses”</div>
+<div style="margin-top:14px"><span class="chip">Sin precio</span><span class="chip">Sin fotos</span><span class="chip">Sin disponibilidad</span><span class="chip red">Estafas con adelantos</span></div>
+</div>
+</div>
+<div class="mut" style="margin-top:30px;font-size:23px"><b style="color:var(--ink)">El cliente que paga es el arrendador</b>: propietarios y administradores sin un canal profesional para publicar, destacar y verificar sus anuncios.</div>
+
+<!--
+[0:15–1:10] El mercado existe: Madre de Dios tiene la mayor proporción de viviendas alquiladas del Perú. Pero se alquila por Facebook, WhatsApp y carteles: sin precio, sin fotos, sin saber si sigue disponible, y con estafas de adelanto. Nuestro cliente, el que paga, es el arrendador: no tiene un canal profesional.
+-->
+
+---
+
+# Fichas claras y verificadas, en un solo lugar
+
+<table class="cmp">
+<thead>
+<tr><th></th><th>Facebook / WhatsApp</th><th>Portales nacionales</th><th style="color:#0b6e4f">UBIKHA</th></tr>
+</thead>
+<tbody>
+<tr><td>Precio, zona y fotos en un formato</td><td class="n">—</td><td class="y">●</td><td class="y">●</td></tr>
+<tr><td>Anuncios revisados antes de publicarse</td><td class="n">—</td><td class="n">—</td><td class="y">●</td></tr>
+<tr><td>Alquiler por meses en Madre de Dios</td><td class="y">●</td><td class="n">—</td><td class="y">●</td></tr>
+<tr><td>Funciona con señal débil (app offline-first)</td><td class="n">—</td><td class="n">—</td><td class="y">●</td></tr>
+<tr><td>Reportes de usuarios y moderación</td><td class="n">—</td><td class="n">—</td><td class="y">●</td></tr>
+</tbody>
+</table>
+<div style="margin-top:28px;font-size:22px"><span class="chip">Inquilino: busca gratis</span><span class="chip">Arrendador: suscripción</span><span class="chip">Moderación antes de publicar</span></div>
+
+<!--
+[1:10–1:55] Frente a Facebook y a los portales nacionales, UBIKHA es el único que combina ficha completa, revisión antes de publicar, foco en alquiler por meses en la región y una app pensada para señal débil. El inquilino busca gratis; el arrendador paga una suscripción.
+-->
+
+---
+
+# Demo en vivo: del catálogo a la publicación
+
+<div style="display:grid;grid-template-columns:7fr 4fr;gap:34px;align-items:center">
+<video id="demo" src="/demo.webm" muted playsinline preload="auto" onclick="this.paused?this.play():this.pause()" style="width:100%"></video>
+<div style="font-size:20px;line-height:1.55">
+<b style="color:#0b6e4f">Inquilino</b><br>① Explora el catálogo con fotos y precios<br>② Revisa la ficha: comodidades y reseñas<br>③ Guarda favoritos y reserva<br><br>
+<b style="color:#0b6e4f">Arrendador</b><br>① Panel: anuncios activos y en revisión<br>② Publica guiado: tipo, ubicación, capacidad y comodidades<br>③ Cada anuncio se revisa antes de ser visible
+</div>
+</div>
+<div class="small" style="margin-top:10px">MVP web real (React 19 + TypeScript). Datos de ejemplo de Puerto Maldonado.</div>
+
+<!--
+[1:55–3:05] Esta es la aplicación funcionando. El inquilino explora el catálogo, abre la ficha con fotos, comodidades y reseñas, guarda favoritos y reserva. Ahora el arrendador: ve su panel con anuncios activos y en revisión, y publica uno nuevo guiado paso a paso —tipo de propiedad, ubicación, capacidad y comodidades—; cada anuncio pasa por revisión antes de ser visible. Los filtros por zona y precio son el siguiente paso del roadmap.
+-->
+
+---
+
+# Serverless en AWS São Paulo: se paga por uso
+
+<div style="display:flex;gap:16px;align-items:stretch;margin-top:6px">
+<div class="box" style="flex:1"><b>App UBIKHA</b>Web + móvil offline-first</div><div class="arrow">→</div>
+<div style="display:flex;flex-direction:column;gap:10px;flex:1"><div class="box"><b>Cognito</b>Login, roles, MFA admin</div><div class="box hl"><b>API Gateway</b>Una sola entrada</div></div><div class="arrow">→</div>
+<div style="display:flex;flex-direction:column;gap:10px;flex:1"><div class="box"><b>λ Usuarios</b></div><div class="box"><b>λ Búsqueda</b></div><div class="box"><b>λ Publicaciones</b></div></div><div class="arrow">→</div>
+<div style="display:flex;flex-direction:column;gap:10px;flex:1.1"><div class="box"><b>RDS Multi-AZ</b>Base de datos relacional</div><div class="box"><b>S3 + CloudFront</b>Fotos cerca del usuario</div></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:38px">
+<div><div class="num">US$ 69.59</div><div class="mut">al mes en AWS (precio de lista, S/ 2,881 el año 1)</div></div>
+<div><div class="num">3 niveles</div><div class="mut">de cifrado + KMS, MFA y mínimo privilegio</div></div>
+<div><div class="num">Ley 29733</div><div class="mut">protección de datos personales, banco inscrito</div></div>
+<div><div class="num">0</div><div class="mut">servidores propios que comprar</div></div>
+</div>
+<div class="small" style="margin-top:18px">Arquitectura objetivo, presupuestada en el CAPEX (CAP-03, CAP-05, CAP-06). El MVP de la demo es el frontend ya construido.</div>
+
+<!--
+[3:05–3:45] La arquitectura objetivo es serverless en AWS São Paulo: Cognito para identidad, API Gateway, tres funciones Lambda, RDS Multi-AZ y S3 con CloudFront. Cuesta unos 70 dólares al mes y no compramos servidores. La seguridad y la Ley 29733 ya están presupuestadas en la inversión.
+-->
+
+---
+
+# Cobramos al arrendador; el inquilino entra gratis
+
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px">
+<div class="card"><h3>Plan Pro</h3><div class="p">S/ 39<span class="small"> / mes</span></div><p>Hasta 3 publicaciones</p></div>
+<div class="card hl"><h3>Plan Gestión</h3><div class="p">S/ 99<span class="small"> / mes</span></div><p>Hasta 10 publicaciones</p></div>
+<div class="card"><h3>Anuncio destacado</h3><div class="p">S/ 15</div><p>7 días arriba del catálogo · ~8 por cliente al año</p></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:34px">
+<div><div class="num">S/ 200</div><div class="mut">CAC por arrendador (embajador universitario + anuncios)</div></div>
+<div><div class="num">2 %</div><div class="mut">churn mensual (≈ 22 % anual)</div></div>
+<div><div class="num">S/ 740</div><div class="mut">ingreso anual por cliente (año 1)</div></div>
+<div><div class="num">S/ 3,281</div><div class="mut">LTV por cliente</div></div>
+<div><div class="num" style="color:#ff6b4a">16×</div><div class="mut">LTV / CAC</div></div>
+</div>
+<div class="small" style="margin-top:22px">LTV = ingreso anual por cliente × 95.5 % (descontada la pasarela de 4.5 %) ÷ churn anual. Meta defendible: ≥ 3×.</div>
+
+<!--
+[3:45–4:35] Ingresos por suscripción: Plan Pro de 39 soles al mes, Plan Gestión de 99, más anuncios destacados de 15 soles. Cada arrendador nos cuesta 200 soles captarlo y deja unos 740 soles al año. Con un churn de 2% mensual, el LTV es unos 3,300 soles: más de 16 veces el CAC. Aunque fuera cuatro veces peor, seguiría sobre el umbral de 3.
+-->
+
+---
+
+# Viable a 5 años: VAN S/ 51,954 y TIR 28.6 %
+
+<div class="grid2">
+<div>
+<div class="stat"><span>Inversión inicial</span><b>S/ 62,977</b></div>
+<div class="stat"><span>VAN económico (WACC 12.7 %)</span><b class="g">S/ 51,954</b></div>
+<div class="stat"><span>TIR económica</span><b class="g">28.6 %</b></div>
+<div class="stat"><span>Beneficio / costo</span><b>1.82</b></div>
+<div class="stat"><span>Payback</span><b>3.6 años</b></div>
+<div class="stat"><span>VAN / TIR del inversionista (COK 16 %)</span><b>S/ 42,602 · 34.2 %</b></div>
+</div>
+<div>
+<Charts kind="flow" />
+<div class="small" style="margin-top:6px"><span style="color:#0b6e4f">■</span> Ingresos &nbsp;<span style="color:#c5cfca">■</span> OPEX · Año 5: S/ 208,799 vs S/ 80,356 · EBITDA positivo desde el año 2</div>
+<div style="margin-top:12px"><span class="chip">60 % capital propio S/ 37,786</span><span class="chip">40 % préstamo S/ 25,191 al 11 %</span></div>
+<div style="margin-top:6px"><span class="chip">VAN &gt; 0 aun con tasa de 22 % (S/ 17,200)</span></div>
+</div>
+</div>
+
+<!--
+[4:35–6:00] La inversión inicial es de 62,977 soles, financiada 60% con capital propio y 40% con un préstamo al 11%. A 5 años, el VAN económico es de 52 mil soles al WACC de 12.7%, con TIR de 28.6% y beneficio-costo de 1.82. El payback es de 3.6 años. Año 1 es pérdida, EBITDA positivo desde el año 2, y el VAN sigue siendo positivo incluso descontando al 22%.
+-->
+
+---
+
+# En 10,000 escenarios, UBIKHA crea valor en <span style="color:#0b6e4f">84 %</span>
+
+<div class="grid2">
+<div><Charts kind="hist" /><div style="margin-top:10px"><span class="chip">Clientes</span><span class="chip">Crecimiento</span><span class="chip">Churn</span><span class="chip">CAC</span><span class="chip">Precio</span><span class="chip">Destacados</span><span class="chip">CAPEX</span></div></div>
+<div>
+<div class="stat"><span>P(VAN &gt; 0)</span><b class="g">84.0 %</b></div>
+<div class="stat"><span>VAN medio</span><b>S/ 43,864</b></div>
+<div class="stat"><span>Percentil 5 del VAN</span><b class="c">−S/ 22,819</b></div>
+<div class="stat"><span>VaR 95 % (media − P5)</span><b class="c">S/ 66,683</b></div>
+<div style="margin-top:12px;font-size:16px;font-weight:700">Qué mueve el VAN <span class="small" style="font-weight:500"><span style="color:#ff6b4a">■</span> peor caso del rango · <span style="color:#0b6e4f">■</span> mejor caso</span></div><Charts kind="tornado" />
+</div>
+</div>
+<div class="small" style="margin-top:6px">Distribuciones triangulares: clientes y crecimiento ±40 %, churn 1–4 %, CAC S/ 150–300, precio ±10 %, destacados 5–11, CAPEX −10 %/+30 %. Código y 10,000 corridas entregados.</div>
+
+<!--
+[6:00–7:05] Simulamos 10 mil escenarios variando clientes, crecimiento, churn, CAC, precio, destacados y CAPEX. En 84% de los casos el VAN es positivo; el VAN medio es 44 mil soles. El peor 5% pierde más de 22 mil, y el VaR al 95% es 66 mil respecto a la media. La lectura: el riesgo está en conseguir clientes, no en la tecnología ni en la nube. Por eso el plan arranca con embajadores universitarios en una sola ciudad.
+-->
+
+---
+
+# Un tablero para decidir con datos
+
+<Dashboard />
+
+<!--
+[7:05–8:30] Este es el tablero conectado al modelo: cambien un supuesto y se recalculan VAN, TIR, payback y LTV sobre CAC en vivo. Si el crecimiento baja o el churn sube, vemos al instante dónde el proyecto deja de crear valor. [En vivo: botón Pesimista, luego Optimista, luego mover crecimiento y churn.]
+-->
+
+---
+
+# Escalar ciudades, no el equipo
+
+<div style="display:flex;justify-content:space-between;text-align:center;margin-top:10px">
+<div><div class="num">57</div><div class="mut">Año 1<br>Puerto Maldonado</div></div>
+<div><div class="num">97</div><div class="mut">Año 2<br>+ Pucallpa y Tarapoto</div></div>
+<div><div class="num">146</div><div class="mut">Año 3</div></div>
+<div><div class="num">198</div><div class="mut">Año 4</div></div>
+<div><div class="num" style="color:#ff6b4a;font-size:60px">247</div><div class="mut">Año 5<br>arrendadores pagando</div></div>
+</div>
+<div class="grid2" style="margin-top:34px">
+<div><b style="font-size:19px">Alianzas</b><div style="margin-top:8px"><span class="chip">UNAMAD y universidades</span><span class="chip">Embajadores universitarios</span><span class="chip">ProInnóvate (cofinanciamiento)</span><span class="chip">StartUp Perú</span></div>
+<div class="small" style="margin-top:10px">Abrir una ciudad = activar su catálogo + un practicante de moderación (S/ 600 al mes desde el año 2).</div></div>
+<div><b style="font-size:19px">Impacto regional</b><div style="margin-top:8px"><span class="chip">Menos recorridos: la búsqueda empieza en el celular</span><span class="chip">Menos estafas</span><span class="chip">Mejor uso de viviendas existentes</span><span class="chip">Nube serverless</span></div></div>
+</div>
+
+<!--
+[8:30–9:15] Sin crecer el equipo, pasamos de 57 arrendadores en el año 1 a 247 en el año 5, abriendo Pucallpa y Tarapoto en el año 2, apoyados en universidades y embajadores. ProInnóvate y StartUp Perú son nuestra ruta de cofinanciamiento. El impacto: menos recorridos en mototaxi, menos estafas, y mejor uso de las viviendas que ya existen.
+-->
+
+---
+
+# Buscamos S/ 37,786 de capital para lanzar
+
+<div style="display:flex;height:64px;border-radius:14px;overflow:hidden;font-weight:700;color:#fff;font-size:17px">
+<div style="width:76.5%;background:#0b6e4f;padding:20px">Desarrollo S/ 45,600</div><div style="width:5%;background:#3f9b7b"></div><div style="width:18.5%;background:#ff6b4a;padding:20px">Equipos S/ 11,050</div>
+</div>
+<div class="grid2" style="margin-top:16px;font-size:16px">
+<div class="mut">Desarrollo: MVP web, app offline-first, AWS, UX y seguridad. Cumplimiento (S/ 2,954): Ley 29733, marca INDECOPI, empresa. Equipos: laptops (S/ 7,800 en especie), smartphones y UPS.</div>
+<div><div class="stat"><span>Inversión total (CAPEX + capital de trabajo)</span><b>S/ 62,977</b></div>
+<div class="stat"><span>Capital propio / inversionista ángel (60 %)</span><b class="g">S/ 37,786</b></div>
+<div class="stat"><span>Préstamo bancario al 11 % (40 %)</span><b>S/ 25,191</b></div></div>
+</div>
+<div style="margin-top:20px;font-size:30px;font-weight:800">ubikha · decidir dónde vivir, <span style="color:#0b6e4f">sin adivinar.</span> Gracias.</div>
+
+<!--
+[9:15–10:00] Pedimos 37,786 soles de capital: el 76% va al desarrollo y el resto a cumplimiento legal y equipos. Con eso, el proyecto devuelve un VAN de 52 mil soles y una TIR de 28.6%, y la simulación dice que crea valor en 84% de los escenarios. UBIKHA: decidir dónde vivir, sin adivinar. Gracias; estamos atentos a sus preguntas.
+-->

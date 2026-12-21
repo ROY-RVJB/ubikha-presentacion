@@ -1,0 +1,18 @@
+:root{--g:#0b6e4f;--c:#ff6b4a;--ink:#14201a;--mut:#5f6f67}
+.slidev-layout{font-family:'Manrope','Inter',system-ui,sans-serif;color:var(--ink);padding:40px 64px;display:flex;flex-direction:column;justify-content:center}
+.slidev-layout h1{font-size:44px;font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0 0 30px;color:var(--ink)}
+.big{font-size:104px;font-weight:800;color:var(--g);line-height:1;letter-spacing:-.03em}
+.mut{color:var(--mut)}.small{font-size:15px;color:var(--mut)}
+.chip{display:inline-block;background:#e6f2ec;color:var(--g);border-radius:999px;padding:7px 18px;font-size:18px;font-weight:600;margin:5px 8px 5px 0}.chip.red{background:#ffe7e1;color:#c2381f}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.stat{border-top:1px solid #e4ebe7;padding:14px 0;display:flex;justify-content:space-between;align-items:baseline;gap:16px}.stat span{color:var(--mut);font-size:20px}.stat b{font-size:36px;white-space:nowrap;font-weight:800}
+.stat b.g{color:var(--g)}.stat b.c{color:var(--c)}
+.card{border:1px solid #dfe7e2;border-radius:16px;padding:18px 20px;background:#fff}.card.hl{border:2px solid var(--g)}
+.card h3{margin:0 0 6px;font-size:22px}.card .p{font-size:46px;font-weight:800}.card p{margin:4px 0 0;font-size:17px;color:var(--mut)}
+table.cmp{width:100%;border-collapse:collapse;font-size:21px}table.cmp th{font-size:17px;color:var(--mut);text-align:center;padding:8px}table.cmp td{padding:15px 8px;border-top:1px solid #e4ebe7;text-align:center}table.cmp td:first-child{text-align:left}
+.y{color:var(--g);font-weight:800}.n{color:#c5cfca}
+.box{border:1.5px solid #d6e0da;border-radius:12px;padding:14px 16px;background:#fff;font-size:17px}.box b{display:block;font-size:20px}.box.hl{background:#e6f2ec;border-color:var(--g)}
+.arrow{color:#9fb0a7;font-size:26px;align-self:center}
+.cover{background:var(--g);color:#fff}.cover h1{color:#fff;font-size:112px;margin:0}.cover .tag{font-size:32px;color:#d8efe5;margin-top:6px}
+.num{font-size:52px;font-weight:800;color:var(--g)}
+video{border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.18)}
