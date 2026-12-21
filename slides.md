@@ -12,7 +12,12 @@ drawings: { enabled: false }
 <div class="cover" style="position:absolute;inset:0;padding:70px 90px;display:flex;flex-direction:column;justify-content:center">
 <h1>ubikha</h1>
 <div class="tag">Decidir dónde vivir en Puerto Maldonado, sin adivinar.</div>
-<div style="margin-top:70px;font-size:20px;color:#d8efe5;line-height:1.7">Cristian Achiri Copacondori · Roy Ccorimanya Apaza · Ronald Alexander Suni Ayma<br>Formulación y Evaluación de Proyectos de Información · Ingeniería de Sistemas e Informática · UNAMAD</div>
+<div style="margin-top:64px;display:flex;gap:46px">
+<div style="border-left:3px solid #7fcfb0;padding-left:18px;font-size:26px;line-height:1.25;color:#fff;font-weight:600">Cristian<br><span style="font-weight:400;color:#d8efe5">Achiri Copacondori</span></div>
+<div style="border-left:3px solid #7fcfb0;padding-left:18px;font-size:26px;line-height:1.25;color:#fff;font-weight:600">Roy<br><span style="font-weight:400;color:#d8efe5">Ccorimanya Apaza</span></div>
+<div style="border-left:3px solid #7fcfb0;padding-left:18px;font-size:26px;line-height:1.25;color:#fff;font-weight:600">Ronald Alexander<br><span style="font-weight:400;color:#d8efe5">Suni Ayma</span></div>
+</div>
+<div style="margin-top:34px;font-size:19px;line-height:1.55;color:#bfe3d3">Formulación y Evaluación de Proyectos de Información<br>Ingeniería de Sistemas e Informática · UNAMAD</div>
 <div style="position:absolute;bottom:50px;font-size:18px;color:#bfe3d3">Alquiler residencial por meses · Madre de Dios → Pucallpa y Tarapoto</div>
 </div>
 
