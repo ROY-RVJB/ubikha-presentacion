@@ -67,30 +67,24 @@ drawings: { enabled: false }
 
 ---
 
-# Demo en vivo: la app funcionando
+# La app real, funcionando hoy
 
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:6px">
-<div style="background:#fff;border:1px solid #d7e4dd;border-radius:14px;padding:22px 26px;font-size:21px;line-height:1.6">
-<b style="color:#0b6e4f;font-size:24px">Inquilino · busca gratis</b><br>① Catálogo con mapa y fotos<br>② Filtra por zona, tipo y precio<br>③ Ficha con comodidades<br>④ Contacta al arrendador por WhatsApp
+<div style="display:flex;flex-direction:column;align-items:center;margin-top:-4px">
+<video src="/demo.mp4" poster="/demo-poster.jpg" controls preload="auto" style="width:800px;border-radius:14px;border:1px solid #d7e4dd;box-shadow:0 10px 30px rgba(11,110,79,.18)"></video>
+<div class="small" style="margin-top:12px">MVP web real: Next.js · NestJS · Supabase (PostgreSQL). Datos de prueba de Puerto Maldonado.</div>
 </div>
-<div style="background:#fff;border:1px solid #d7e4dd;border-radius:14px;padding:22px 26px;font-size:21px;line-height:1.6">
-<b style="color:#0b6e4f;font-size:24px">Arrendador · quien paga</b><br>① Panel con sus anuncios<br>② Publica un inmueble paso a paso<br>③ Cada anuncio se revisa antes de ser visible
-</div>
-</div>
-<div style="margin-top:26px;font-size:22px;color:#0b6e4f;font-weight:700;text-align:center">▶ Cambiar a la aplicación (otra ventana)</div>
-<div class="small" style="margin-top:14px">MVP web real: Next.js · NestJS · Supabase (PostgreSQL). Datos de prueba de Puerto Maldonado.</div>
 
 <!--
-[1:55–3:05] Ahora la aplicación funcionando, en vivo. Como inquilino busco gratis: catálogo con mapa y fotos, filtro por zona, tipo y precio, ficha con comodidades y contacto directo al arrendador por WhatsApp. Como arrendador, que es quien paga, veo mis anuncios y publico uno nuevo paso a paso; cada anuncio se revisa antes de ser visible. [Alt+Tab a la app; si falla, seguir con el relato y volver a las diapositivas.]
+[1:55–3:05] ENTRADA (10 s, antes de dar play): "Les contamos el problema; ahora véanlo funcionando. Son unos cuarenta segundos de la aplicación real, con el inquilino y con el arrendador." Dar play y callar: el video tiene voz en off propia (43 s). RETOMA (17 s): "Eso no es una maqueta: es una aplicación real, que funciona hoy. El inquilino encuentra y contacta en segundos, y el arrendador publica sin complicarse. Esa base está lista para crecer." Si preguntan la tecnología: Next.js, NestJS y Supabase (PostgreSQL), backend en Render.
 -->
 
 ---
 
-# Serverless en AWS São Paulo: se paga por uso
+# Validamos barato hoy; luego AWS São Paulo
 
 <div style="display:flex;gap:16px;align-items:stretch;margin-top:6px">
-<div class="box" style="flex:1"><b>App UBIKHA</b>Web + móvil offline-first</div><div class="arrow">→</div>
-<div style="display:flex;flex-direction:column;gap:10px;flex:1"><div class="box"><b>Cognito</b>Login, roles, MFA admin</div><div class="box hl"><b>API Gateway</b>Una sola entrada</div></div><div class="arrow">→</div>
+<div class="box" style="flex:1"><b>App UBIKHA</b>Web hoy · móvil con señal débil (hoja de ruta)</div><div class="arrow">→</div>
+<div style="display:flex;flex-direction:column;gap:10px;flex:1"><div class="box"><b>Cognito</b>Login y roles</div><div class="box hl"><b>API Gateway</b>Una sola entrada</div></div><div class="arrow">→</div>
 <div style="display:flex;flex-direction:column;gap:10px;flex:1"><div class="box"><b>λ Usuarios</b></div><div class="box"><b>λ Búsqueda</b></div><div class="box"><b>λ Publicaciones</b></div></div><div class="arrow">→</div>
 <div style="display:flex;flex-direction:column;gap:10px;flex:1.1"><div class="box"><b>RDS Multi-AZ</b>Base de datos relacional</div><div class="box"><b>S3 + CloudFront</b>Fotos cerca del usuario</div></div>
 </div>
@@ -100,10 +94,10 @@ drawings: { enabled: false }
 <div><div class="num">Ley 29733</div><div class="mut">protección de datos personales, banco inscrito</div></div>
 <div><div class="num">0</div><div class="mut">servidores propios que comprar</div></div>
 </div>
-<div class="small" style="margin-top:18px">Arquitectura objetivo, presupuestada en el CAPEX (CAP-03, CAP-05, CAP-06). El MVP de la demo es el frontend ya construido.</div>
+<div class="small" style="margin-top:18px"><b>Hoy:</b> Next.js + NestJS + Supabase (PostgreSQL) en Render. <b>Objetivo:</b> esta arquitectura en AWS, presupuestada en el CAPEX (CAP-03, CAP-05, CAP-06); todavía no está construida.</div>
 
 <!--
-[3:05–3:45] La arquitectura objetivo es serverless en AWS São Paulo: Cognito para identidad, API Gateway, tres funciones Lambda, RDS Multi-AZ y S3 con CloudFront. Cuesta unos 70 dólares al mes y no compramos servidores. La seguridad y la Ley 29733 ya están presupuestadas en la inversión.
+[3:05–3:45] Hoy el producto corre sobre servicios baratos, suficientes para validar. Lo siguiente es llevarlo a la nube de Amazon, en su región de São Paulo: se paga solo por lo que se usa, no compramos servidores y los datos van cifrados. Cuesta unos setenta dólares al mes. La app móvil que funciona con señal débil, clave en Madre de Dios, y la migración a la nube ya están presupuestadas en la inversión y aún no están construidas. (Solo si preguntan: Cognito, API Gateway, 3 Lambdas, RDS Multi-AZ, S3 + CloudFront.)
 -->
 
 ---
@@ -122,10 +116,10 @@ drawings: { enabled: false }
 <div><div class="num">S/ 3,281</div><div class="mut">LTV por cliente</div></div>
 <div><div class="num" style="color:#ff6b4a">16×</div><div class="mut">LTV / CAC</div></div>
 </div>
-<div class="small" style="margin-top:22px">LTV = ingreso anual por cliente × 95.5 % (descontada la pasarela de 4.5 %) ÷ churn anual. Meta defendible: ≥ 3×.</div>
+<div class="small" style="margin-top:22px">Ingresos: S/ 42,156 con 57 arrendadores (año 1) y S/ 208,799 con 247 (año 5). LTV = ingreso anual por cliente × 95.5 % ÷ churn anual: cálculo propio, meta defendible ≥ 3×. El cobro dentro de la app es el siguiente paso.</div>
 
 <!--
-[3:45–4:35] Ingresos por suscripción: Plan Pro de 39 soles al mes, Plan Gestión de 99, más anuncios destacados de 15 soles. Cada arrendador nos cuesta 200 soles captarlo y deja unos 740 soles al año. Con un churn de 2% mensual, el LTV es unos 3,300 soles: más de 16 veces el CAC. Aunque fuera cuatro veces peor, seguiría sobre el umbral de 3.
+[3:45–4:35] ¿Y cómo gana dinero UBIKHA? El inquilino busca gratis; quien paga es el arrendador, por suscripción. Plan Pro: 39 soles al mes, hasta tres anuncios. Plan Gestión: 99 soles, hasta diez. Y el anuncio destacado: 15 soles por una semana arriba del catálogo. Con 57 arrendadores en el año uno ingresamos unos 42 mil soles; con 247 en el año cinco, casi 209 mil. Captar a cada arrendador cuesta 200 soles; asumimos 2 % de bajas al mes y 4.5 % de comisión de cobro. Cada cliente deja unos 740 soles al año y, según nuestro propio cálculo, vale unas dieciséis veces lo que cuesta captarlo. El cobro dentro de la app es el siguiente paso.
 -->
 
 ---
@@ -195,13 +189,13 @@ drawings: { enabled: false }
 <div><div class="num" style="color:#ff6b4a;font-size:60px">247</div><div class="mut">Año 5<br>arrendadores pagando</div></div>
 </div>
 <div class="grid2" style="margin-top:34px">
-<div><b style="font-size:19px">Alianzas</b><div style="margin-top:8px"><span class="chip">UNAMAD y universidades</span><span class="chip">Embajadores universitarios</span><span class="chip">ProInnóvate (cofinanciamiento)</span><span class="chip">StartUp Perú</span></div>
+<div><b style="font-size:19px">Alianzas</b><div style="margin-top:8px"><span class="chip">UNAMAD y universidades</span><span class="chip">Embajadores universitarios</span><span class="chip">ProInnóvate: a postular cuando abra su convocatoria regional</span></div>
 <div class="small" style="margin-top:10px">Abrir una ciudad = activar su catálogo + un practicante de moderación (S/ 600 al mes desde el año 2).</div></div>
-<div><b style="font-size:19px">Impacto regional</b><div style="margin-top:8px"><span class="chip">Menos recorridos: la búsqueda empieza en el celular</span><span class="chip">Menos estafas</span><span class="chip">Mejor uso de viviendas existentes</span><span class="chip">Nube serverless</span></div></div>
+<div><b style="font-size:19px">Impacto regional</b><div style="margin-top:8px"><span class="chip">Menos recorridos: la búsqueda empieza en el celular</span><span class="chip">Menos estafas</span><span class="chip">Mejor uso de viviendas existentes</span></div></div>
 </div>
 
 <!--
-[8:30–9:15] Sin crecer el equipo, pasamos de 57 arrendadores en el año 1 a 247 en el año 5, abriendo Pucallpa y Tarapoto en el año 2, apoyados en universidades y embajadores. ProInnóvate y StartUp Perú son nuestra ruta de cofinanciamiento. El impacto: menos recorridos en mototaxi, menos estafas, y mejor uso de las viviendas que ya existen.
+[8:30–9:15] Este negocio crece con aliados, no con más gente. Primero, la UNAMAD y otras universidades: de ahí salen los embajadores que captan arrendadores, y eso ya está dentro de los 200 soles de captación. Segundo, fondos públicos de innovación como ProInnóvate: una vía a la que postularemos cuando abra su convocatoria para nuestra región, para cofinanciar el lanzamiento; no la damos por asumida en las cifras. Con esa base abrimos Pucallpa y Tarapoto en el año dos: de 57 a 97 arrendadores, y a 247 en el año cinco. Abrir una ciudad cuesta un practicante de soporte, no un equipo nuevo. Y con eso le paso la palabra a Alexander.
 -->
 
 ---
