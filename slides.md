@@ -88,13 +88,23 @@ drawings: { enabled: false }
 <div style="display:flex;flex-direction:column;gap:10px;flex:1"><div class="box"><b>λ Usuarios</b></div><div class="box"><b>λ Búsqueda</b></div><div class="box"><b>λ Publicaciones</b></div></div><div class="arrow">→</div>
 <div style="display:flex;flex-direction:column;gap:10px;flex:1.1"><div class="box"><b>RDS Multi-AZ</b>Base de datos relacional</div><div class="box"><b>S3 + CloudFront</b>Fotos cerca del usuario</div></div>
 </div>
-<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:38px">
-<div><div class="num">US$ 69.59</div><div class="mut">al mes en AWS (precio de lista, S/ 2,881 el año 1)</div></div>
-<div><div class="num">3 niveles</div><div class="mut">de cifrado + KMS, MFA y mínimo privilegio</div></div>
-<div><div class="num">Ley 29733</div><div class="mut">protección de datos personales, banco inscrito</div></div>
-<div><div class="num">0</div><div class="mut">servidores propios que comprar</div></div>
+<div style="display:flex;align-items:stretch;gap:22px;margin-top:34px">
+<div style="flex:1.15;background:#fff;border:1px solid #d7e4dd;border-radius:14px;padding:18px 24px">
+<div class="mut" style="font-size:16px;letter-spacing:.06em;text-transform:uppercase">Hoy · MVP en producción</div>
+<div style="display:flex;gap:30px;align-items:center;margin-top:14px">
+<div class="lg"><img src="/logos/nextdotjs.svg"><span>Next.js</span></div>
+<div class="lg"><img src="/logos/nestjs.svg"><span>NestJS</span></div>
+<div class="lg"><img src="/logos/supabase.svg"><span>Supabase</span></div>
+<div class="lg"><img src="/logos/render.svg"><span>Render</span></div>
+</div></div>
+<div class="arrow" style="align-self:center">→</div>
+<div style="flex:1;background:#fff;border:2px solid #0b6e4f;border-radius:14px;padding:18px 24px">
+<div class="mut" style="font-size:16px;letter-spacing:.06em;text-transform:uppercase">Objetivo · presupuestado</div>
+<div style="display:flex;gap:18px;align-items:center;margin-top:10px">
+<div class="lg"><img src="/logos/amazonaws.svg" style="height:46px"><span>AWS São Paulo</span></div>
+<div style="margin-left:auto;text-align:right"><div class="num" style="font-size:40px">US$ 69.59</div><div class="mut" style="font-size:15px">al mes · sin comprar servidores</div></div>
+</div></div>
 </div>
-<div class="small" style="margin-top:18px"><b>Hoy:</b> Next.js + NestJS + Supabase (PostgreSQL) en Render. <b>Objetivo:</b> esta arquitectura en AWS, presupuestada en el CAPEX (CAP-03, CAP-05, CAP-06); todavía no está construida.</div>
 
 <!--
 [3:05–3:45] Hoy el producto corre sobre servicios baratos, suficientes para validar. Lo siguiente es llevarlo a la nube de Amazon, en su región de São Paulo: se paga solo por lo que se usa, no compramos servidores y los datos van cifrados. Cuesta unos setenta dólares al mes. La app móvil que funciona con señal débil, clave en Madre de Dios, y la migración a la nube ya están presupuestadas en la inversión y aún no están construidas. (Solo si preguntan: Cognito, API Gateway, 3 Lambdas, RDS Multi-AZ, S3 + CloudFront.)
@@ -110,14 +120,14 @@ drawings: { enabled: false }
 <div class="card"><h3>Anuncio destacado</h3><div class="p">S/ 15</div><p>7 días arriba del catálogo · ~8 por cliente al año</p></div>
 </div>
 <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:34px">
-<div><div class="num">S/ 200</div><div class="mut">CAC por arrendador (embajador universitario + anuncios)</div></div>
-<div><div class="num">2 %</div><div class="mut">churn mensual (≈ 22 % anual)</div></div>
-<div><div class="num">S/ 740</div><div class="mut">ingreso anual por cliente (año 1)</div></div>
+<div><div class="num">S/ 200</div><div class="mut">CAC por arrendador</div></div>
+<div><div class="num">2 %</div><div class="mut">churn mensual</div></div>
+<div><div class="num">S/ 740</div><div class="mut">ingreso por cliente al año</div></div>
 <div><div class="num">S/ 3,281</div><div class="mut">LTV por cliente</div></div>
 <div><div class="num" style="color:#ff6b4a">16×</div><div class="mut">LTV / CAC</div></div>
 </div>
-<div class="small" style="margin-top:22px">Ingresos: S/ 42,156 con 57 arrendadores (año 1) y S/ 208,799 con 247 (año 5). LTV = ingreso anual por cliente × 95.5 % ÷ churn anual: cálculo propio, meta defendible ≥ 3×. El cobro dentro de la app es el siguiente paso.</div>
-<div style="margin-top:14px"><b style="font-size:19px">Aliados</b> <span class="chip">UNAMAD y universidades: embajadores (ya dentro del CAC)</span><span class="chip">ProInnóvate: a postular, no incluido en las cifras</span></div>
+<div class="small" style="margin-top:20px">Ingresos: S/ 42,156 (año 1) → S/ 208,799 (año 5) · LTV/CAC: cálculo propio · Cobro en la app: siguiente paso</div>
+<div style="margin-top:14px"><b style="font-size:19px">Aliados</b> <span class="chip">UNAMAD: embajadores</span><span class="chip">ProInnóvate: a postular</span></div>
 
 <!--
 [3:45–4:45] ¿Y cómo gana dinero UBIKHA? El inquilino busca gratis; quien paga es el arrendador, por suscripción. Plan Pro: 39 soles al mes, hasta tres anuncios. Plan Gestión: 99 soles, hasta diez. Y el anuncio destacado: 15 soles por una semana arriba del catálogo. Con 57 arrendadores en el año uno ingresamos unos 42 mil soles; con 247 en el año cinco, casi 209 mil. Captar a cada arrendador cuesta 200 soles, y ahí entran nuestros aliados: la UNAMAD y otras universidades aportan los embajadores que los captan. Además postularemos a ProInnóvate cuando abra su convocatoria para nuestra región; no lo damos por asumido en las cifras. Asumimos 2 % de bajas al mes y 4.5 % de comisión de cobro. Cada cliente deja unos 740 soles al año y, según nuestro propio cálculo, vale unas dieciséis veces lo que cuesta captarlo. El cobro dentro de la app es el siguiente paso.

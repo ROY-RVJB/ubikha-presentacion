@@ -16,3 +16,4 @@ table.cmp{width:100%;border-collapse:collapse;font-size:21px}table.cmp th{font-s
 .cover{background:var(--g);color:#fff}.cover h1{color:#fff;font-size:112px;margin:0}.cover .tag{font-size:32px;color:#d8efe5;margin-top:6px}
 .num{font-size:52px;font-weight:800;color:var(--g)}
 video{border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.18)}
+.lg{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:16px;font-weight:600;color:#1c2b25}.lg img{height:40px;width:auto;max-width:90px}
